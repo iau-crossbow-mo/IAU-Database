@@ -39,7 +39,7 @@ IC1998GOT;3. Gotzis Indoor Tournament;AUT;Gotzis;IC;21.3.1998;IR900i
 LT1998POZ;Invitational Tournament;CRO;Zvekovac;LT;10.5.1998;IR900
 ENN1998GER;10. Eurocup Ennigerloh;GER;Ennigerloh;IC;30.5.1998;IR1800old
 CC1998IVA;3rd Croatia Cup (Eurocup);CRO;Ivanic Grad;IC;14.6.1998;IR1800Fold
-LT1998DBR;1. Kup Dubrave;CRO;Zvekovac;LT;5.7.1998;IR1800old
+LT1998DBR;1. Kup Dubrave;CRO;Zvekovac;LT;5.7.1998;IR1800Fold
 NC1998SUI;Swiss National Championships;SUI;First;NC;17.7.1998;IR900
 CE1998HUN;Larus Cup;HUN;Velence;IC;30.7.1998;IR900
 WCH1998HUN;9th IAU World Championships;HUN;Velence;WCH;2.8.1998;IR1800Fold
@@ -808,12 +808,13 @@ WCF2026EST;IAU World Cup Finals;EST;Haademeeste;WC;31.10.2026;IR300
 LTI2026KOS2;Kostelec Indoor Tournament;CZE;Kostelec na Hane;LT;21.11.2026;Upcoming
 LTI2026SHL;Indoor Tournament;CZE;Suche Lazce;LT;5.12.2026;Upcoming
 LTI2026CEN;National Evaluations;FRA;Chateroux;LT;6.12.2026;Upcoming
-LTI2027DBR;Dubrava Trophy;CRO;Dubrava;LT;10.1.2027;Upcoming
+LTI2027DBR;Dubrava Trophy;CRO;Dubrava;LT;3.1.2027;Upcoming
+NJCI2027CRO;Croatian Junior National Championships;CRO;Veliko Trgovisce;NC;16.1.2027;Upcoming
+NCI2027CRO;Croatian National Championships;CRO;Veliko Trgovisce;NC;17.1.2027;Upcoming
+LTI2027SHL;Indoor Tournament;CZE;Suche Lazce;LT;6.2.2027;Upcoming
 NCI2027FRA;French National Championships;FRA;Chalons en Champagne;NC;8.2.2027;Upcoming
 ECHI2027FRA;4th IAU European Indoor Championships;FRA;Chalons en Champagne;ECH;13.2.2027;Upcoming
 NCI2027CZE;Czech National Championships;CZE;Kostelec na Hane;NC;6.3.2027;Upcoming
-NCI2027CRO;Croatian National Championships;CRO;Veliko Trgovisce;NC;1.5.2027;Upcoming
-NJCI2027CRO;Croatian Junior National Championships;CRO;Veliko Trgovisce;NC;2.5.2027;Upcoming
 NJC2027CRO;Croatian Junior National Championships;CRO;Krusljevo Selo;NC;29.5.2027;Upcoming
 NC2027FRA;French National Championships;FRA;Bischwiller;NC;5.6.2027;Upcoming
 LT2027DBR;30. Kup Dubrave;CRO;Dubrava;LT;5.6.2027;Upcoming
