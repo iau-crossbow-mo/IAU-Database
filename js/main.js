@@ -123,7 +123,12 @@ const CATEGORY_NAMES = {
     AS: "Assisted Shooters",
     G: "Guests",
 	GM: "Guests - Men",
-	GW: "Guests - Women"
+	GW: "Guests - Women",
+	A1: "Team member 1",
+	A2: "Team member 2",
+	A3: "Team member 3",
+	AI: "Individual",
+	AT: "Teams"
 };
 const levelNames = {
     LT: "Local Tournament",
@@ -134,7 +139,7 @@ const levelNames = {
     WCH: "World Championships"
 };
 
-const CATEGORY_ORDER = ["A", "O", "M", "W", "J", "C","S45", "S", "SM", "SW", "AS", "G", "GM", "GW"];
+const CATEGORY_ORDER = ["A", "O", "M", "W", "J", "C","S45", "S", "SM", "SW", "AS", "G", "GM", "GW","A1","A2","A3","AI","AT"];
 
 // =========================
 // Competition Level Rules
@@ -160,7 +165,9 @@ const FORMAT_COLUMNS = {
     IR1800old: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_d3','d1_total','d2_d1','d2_d2','d2_d3','d2_total','total','rings','tens'],
     IR1800Fold: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_d3','d1_total','d2_d1','d2_d2','d2_d3','d2_total','total','rings','tens','final','final_total'],
 	Eliminations: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_d3','d1_total'],
-	Master: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_total','d2_d1','d2_d2','d2_d3']
+	Master: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_total','d2_d1','d2_d2','d2_d3'],
+	ABligai: ['rank','athlete_id','club','category','d1_total','rings','tens','final_total'],
+	ABliga: ['rank','athlete_id','club','category','d1_d1','d1_d2','d1_d3','d1_total','rings','tens','final_total']
 };
 
 const FORMAT_LABELS = {
@@ -179,7 +186,9 @@ const FORMAT_LABELS = {
     IR1800old: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR900", d2_d1:"65m", d2_d2:"50m", d2_d3:"35m", d2_total:"IR900", total:"IR1800", rings:"R10", tens:"10" },
     IR1800Fold: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR900", d2_d1:"65m", d2_d2:"50m", d2_d3:"35m", d2_total:"IR900", total:"IR1800", rings:"R10", tens:"10", final:"F", final_total:"Total" },
 	Eliminations: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"Q Round", d1_d2:"R32", d1_d3:"R16", d1_total:"Q Rank" },
-	Master: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"50m", d1_d2:"50m", d1_total:"IR600", d2_d1:"QF", d2_d2:"SF", d2_d3:"Final" }
+	Master: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"50m", d1_d2:"50m", d1_total:"IR600", d2_d1:"QF", d2_d2:"SF", d2_d3:"Final" },
+	ABligai: { rank:"Rank", athlete_id:"Athlete", club:"Club", category:"Cat.", d1_total:"IR300", rings:"R10", tens:"10", final_total:"Pts." },
+	ABliga: { rank:"Rank", athlete_id:"Athlete", club:"Club", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR450", rings:"R10", tens:"10" },
 };
 
 const FORMAT_DISPLAY_NAMES = {
@@ -198,7 +207,9 @@ const FORMAT_DISPLAY_NAMES = {
     IR1800old: "Double Classic (Old)",
     IR1800Fold: "Double Classic (Old) + Final",
 	Eliminations: "Eliminations",
-	Master: "Master"
+	Master: "Master",
+	ABligai: "Armbrustliga",
+	ABliga: "Armbrustliga"
 };
 
 let aliasToMain = {};
@@ -827,31 +838,13 @@ function renderAthletesTab() {
 // Render Affiliation (Country or Club)
 // =========================
 
-/*
-function renderAffiliation(athlete, competition) {
 
-    // If National Championship or Local Tournament → show club
-    if (CLUB_BASED_LEVELS.includes(competition.level)) {
-
-        if (!athlete || !athlete.club) return "";
-
-        return `
-            <img src="photos/clubs/${athlete.club}.png"
-                 alt="${athlete.club}"
-                 style="width:24px; height:16px; vertical-align:middle; margin-right:6px;">
-            ${athlete.club}
-        `;
-    }
-
-    // Otherwise → show national flag
-    return athlete ? renderFlag(athlete.country) : "";
-}
-*/
 
 function renderAffiliation(athlete, competition) {
     if (!athlete) return "";
 
-    const isClubCompetition = CLUB_BASED_LEVELS.includes(competition.level);
+    const isClubCompetition = CLUB_BASED_LEVELS.includes(competition.level)||
+  competition.name.toLowerCase().includes('armbrustliga');
 
     // 🔵 CLUB competitions → link to club page
     if (isClubCompetition) {

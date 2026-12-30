@@ -65,9 +65,9 @@ LT2000DBR;3. Kup Dubrave;CRO;Zvekovac;LT;28.5.2000;IR1800old
 ENN2000GER;12. Eurocup Ennigerloh;GER;Ennigerloh;IC;11.6.2000;IR1800
 NC2000CRO;Croatian National Championships;CRO;Velika;NC;25.6.2000;IR1800F
 BC2000CZE;2nd Bohemia Cup (Eurocup);CZE;Otrokovice;IC;9.7.2000;IR1800F
-CC2000IVA;5th Croatia Cup;CRO;Ivanic Grad;IC;3.9.2000;IR1800F
+CC2000IVA;5th Croatia Cup (Eurocup);CRO;Ivanic Grad;IC;3.9.2000;IR1800F
 IC2001GOT;6. Gotzis Indoor Tournament;AUT;Gotzis;IC;24.3.2001;IR900i
-NCI2001FIN;Finnish National Championships;FIN;Kilpailu;NC;8.4.2001;IR600
+NCI2001FIN;Finnish Open National Championships;FIN;Kilpailu;NC;8.4.2001;IR600
 LT2001SUI;Eroffnungsmatch;SUI;First;LT;13.5.2001;IR900
 LT2001DBR;4. Kup Dubrave;CRO;Zvekovac;LT;27.5.2001;IR1800
 ENN2001GER;13. Eurocup Ennigerloh;GER;Ennigerloh;IC;3.6.2001;IR1800
@@ -130,13 +130,13 @@ LT2004OSI;220 Years of Shooting Sport in Croatia;CRO;Osijek;LT;18.9.2004;IR450
 LTI2005KPZ;2. Pozega Cup;CRO;Pozega;LT;27.2.2005;IR900i
 IC2005GOT;11. Gotzis Indoor Tournament;AUT;Gotzis;IC;5.3.2005;IR900i
 LT2005POZ;Invitational Tournament;CRO;Ivanic Grad;LT;30.4.2005;IR900
-IC2005FRA;1er Master Arbalete;FRA;Romainville;IC;1.5.2005;IR900
+IC2005FRA;1er Master Arbalete;FRA;Romainville;IC;1.5.2005;Master
 IC2005AUT;Worldcup Innsbruck;AUT;Innsbruck;IC;7.5.2005;IR1800F
 ENN2005GER;17. Eurocup Ennigerloh;GER;Ennigerloh;IC;15.5.2005;IR1800
+NCI2005FRA;French National Championships;FRA;Nantes;NC;5.6.2005;IR600
 NC2005FRA;French National Championships;FRA;Nantes;NC;5.6.2005;IR1800
 LT2005DBR;8. Kup Dubrave;CRO;Dubrava;LT;6.6.2005;IR1800F
 CC2005IVA;10th Croatia Cup;CRO;Ivanic Grad;IC;26.6.2005;IR1800F
-NCI2005FRA;French National Championships;FRA;Nantes;NC;5.7.2005;IR600
 BC2005CZE;7th Bohemia Cup;CZE;Otrokovice;IC;17.7.2005;IR1800F
 NC2005CRO;Croatian National Championships;CRO;Pozega;NC;17.7.2005;IR1800F
 CE2005NED;Van Gogh Bokaal;NED;Zundert;IC;10.8.2005;IR900
@@ -148,7 +148,7 @@ NCI2005CRO;Croatian National Championships;CRO;Vrbovec;NC;16.10.2005;IR1200F
 ECI2005RUS;2nd IAU European Indoor Championships;RUS;Moscow;CCH;14.11.2005;IR1200F
 LTI2006KPZ;3. Pozega Cup;CRO;Pozega;LT;12.3.2006;IR900i
 IC2006GOT;12. Gotzis Indoor Tournament;AUT;Gotzis;IC;18.3.2006;IR900i
-IC2006FRA;2er Master Arbalete;FRA;Romainville;IC;13.5.2006;IR900
+IC2006FRA;2er Master Arbalete;FRA;Romainville;IC;13.5.2006;Master
 LT2006POZ;Invitational Tournament;CRO;Ivanic Grad;LT;21.5.2006;IR900
 ENN2006GER;18. Eurocup Ennigerloh;GER;Ennigerloh;IC;4.6.2006;IR1800
 LT2006DBR;9. Kup Dubrave;CRO;Dubrava;LT;17.6.2006;IR1800
@@ -157,6 +157,7 @@ NCI2006FRA;French National Championships;FRA;Maisons-Laffite;NC;18.6.2006;IR600
 CC2006IVA;11th Croatia Cup;CRO;Ivanic Grad;IC;25.6.2006;IR1800
 BC2006CZE;8th Bohemia Cup;CZE;Otrokovice;IC;9.7.2006;IR1800F
 NC2006CRO;Croatian National Championships;CRO;Ivanic Grad;NC;16.7.2006;IR1800F
+LT2008GER;German WCH Qualifications;GER;Kiel;LT;22.7.2006;IR1800
 NC2006SUI;Swiss National Championships;SUI;First;NC;5.8.2006;IR900
 CE2006AUT;Styria Cup;AUT;Steyr;IC;24.8.2006;IR900
 WCH2006AUT;13th IAU World Championships;AUT;Steyr;WCH;26.8.2006;IR1800F
@@ -195,7 +196,6 @@ CC2008IVA;13th Croatia Cup;CRO;Ivanic Grad;IC;22.6.2008;IR1800F
 NC2008GER;German National Championship;GER;Kiel;NC;22.6.2008;IR1800
 CE2008SUI;FZO Cup;SUI;Weinfelden;IC;9.7.2008;IR900
 WCH2008SUI;14th IAU World Championships;SUI;Weinfelden;WCH;14.7.2008;IR1800F
-LT2008GER;German WCH Qualifications;GER;Kiel;LT;22.7.2008;IR1800
 BC2008CZE;10th Bohemia Cup;CZE;Otrokovice;IC;9.8.2008;IR900
 IC2008ESB;3rd Europa Cup;CRO;Slavonski Brod;IC;9.11.2008;IR1200
 NCI2008CRO;Croatian National Championships;CRO;Dubrava;NC;23.11.2008;IR1200F
@@ -215,9 +215,8 @@ NC2009FRA;French National Championships;FRA;Chabris;NC;7.6.2009;IR1800
 LT2009FIN;Ruskeasuo Tournament;FIN;Helsinki;LT;7.6.2009;IR900
 CC2009IVA;14th Croatia Cup;CRO;Ivanic Grad;IC;21.6.2009;IR1800F
 BC2009CZE;11th Bohemia Cup;CZE;Otrokovice;IC;5.7.2009;IR1800
-NC2009GER;German National Championship;GER;Herborn-Seelbach;NC;12.7.2009;IR1800
+NC2009GER;German National Championship & ECH Qualifications;GER;Herborn-Seelbach;NC;12.7.2009;IR1800
 LT2009DBR;12. Kup Dubrave;CRO;Dubrava;LT;12.7.2009;IR1800
-LT2009GER;German ECH Qualifications;GER;Herborn-Seelbach;LT;12.7.2009;IR1800
 NC2009FIN;Finnish National Championships;FIN;Helsinki;NC;2.8.2009;IR1800
 NC2009CRO;Croatian National Championships;CRO;Vinkovci;NC;2.8.2009;IR1800F
 CE2009CZE;Otrokovice Cup;CZE;Otrokovice;IC;11.8.2009;IR900
@@ -228,7 +227,7 @@ IC2009ESB;4th Europa Cup;CRO;Slavonski Brod;IC;8.11.2009;IR1200
 LT2009NAP;Bullseye Tournament;FIN;Jarvenpaa;LT;13.12.2009;IR600
 LT2010MAU;Maunulan Tournament;FIN;Maunula;LT;14.2.2010;IR600
 LTI2010KPZ;Pozega Cup;CRO;Pozega;LT;7.3.2010;IR900i
-NCI2010FIN;Finnish National Championships;FIN;Vierumaki;NC;13.3.2010;IR600
+NCI2010FIN;Finnish Open National Championships;FIN;Vierumaki;NC;13.3.2010;IR600
 NCI2010CRO;Croatian National Championships;CRO;Dubrava;NC;28.3.2010;IR1200F
 LT2010SUI;Eroffnungsmatch;SUI;First;LT;25.4.2010;IR900
 ENN2010GER;22. Eurocup Ennigerloh;GER;Ennigerloh;IC;23.5.2010;IR1800
@@ -241,12 +240,12 @@ NCI2010FRA;French National Championships;FRA;Chabris;NC;13.6.2010;IR600
 CC2010IVA;15th Croatia Cup;CRO;Ivanic Grad;IC;20.6.2010;IR1800F
 BC2010CZE;12th Bohemia Cup;CZE;Otrokovice;IC;4.7.2010;IR1800
 NC2010GER;German National Championship;GER;Hausen;NC;10.7.2010;IR900
-SRH2010GER;Hausen Cup;GER;Hausen;IC;11.7.2010;IR1800
+SRH2010GER;Spessart-Rauberland Pokals;GER;Hausen;IC;11.7.2010;IR900
 LT2010DBR;13. Kup Dubrave;CRO;Dubrava;LT;18.7.2010;IR1800
 NC2010RUS;Russian National Championships;RUS;Stavropol;NC;20.7.2010;IR1800F
 IC2010SUI;Swiss Open National Championships;SUI;First;IC;31.7.2010;IR900
 NC2010CRO;Croatian National Championships;CRO;Pozega;NC;8.8.2010;IR1800F
-NC2010FIN;Finnish National Championships;FIN;Helsinki;NC;22.8.2010;IR1800
+NC2010FIN;Finnish Open National Championships;FIN;Helsinki;NC;22.8.2010;IR1800
 CE2010FRA;City Cup of Avon;FRA;Avon;IC;1.9.2010;IR900
 WCH2010FRA;15th IAU World Championships;FRA;Avon;WCH;5.9.2010;IR1800F
 IC2010ESB;5th Europa Cup;CRO;Slavonski Brod;IC;3.10.2010;IR1200
@@ -254,7 +253,7 @@ LT2010NAP;Bullseye Tournament;FIN;Jarvenpaa;LT;12.12.2010;IR600
 NCI2011FRA;French National Championships;FRA;Albi;NC;7.2.2011;IR600
 LT2011MAU;Maunulan Tournament;FIN;Maunula;LT;13.2.2011;IR600
 LTI2011KPZ;Pozega Cup;CRO;Pozega ;LT;6.3.2011;IR900i
-NCI2011FIN;Finnish National Championships;FIN;Maunula;NC;26.3.2011;IR600
+NCI2011FIN;Finnish Open National Championships;FIN;Maunula;NC;26.3.2011;IR600
 NCI2011CRO;Croatian National Championships;CRO;Ivanic Grad;NC;10.4.2011;IR1200F
 LT2011SUI;Eroffnungsmatch;SUI;First;LT;1.5.2011;IR900
 LT2011WUT;Wuttemberg Regional Championship;GER;Freudenstadt;LT;7.5.2011;IR900
@@ -270,7 +269,7 @@ BC2011CZE;13th Bohemia Cup;CZE;Otrokovice;IC;3.7.2011;IR1800
 NC2011CRO;Croatian National Championships;CRO;Pokupsko;NC;10.7.2011;IR1800F
 LT2011GER;German ECH Qualifications;GER;Frankfurt;LT;17.7.2011;IR1800
 NC2011GER;German National Championship;GER;Hausen;NC;23.7.2011;IR900
-SRH2011GER;Hausen Cup;GER;Hausen ;IC;24.7.2011;IR1800
+SRH2011GER;Spessart-Rauberland Pokals;GER;Hausen ;IC;24.7.2011;IR1800
 NC2011FRA;French National Championships;FRA;Cusset;NC;24.7.2011;IR1800
 CE2011HUN;Highlands Cup;HUN;Budapest;IC;2.8.2011;IR900
 ECH2011HUN;10th IAU European Championships;HUN;Budapest;CCH;6.8.2011;IR1800F
@@ -317,7 +316,7 @@ LTI2013KPZ;Pozega Cup;CRO;Pozega;LT;3.3.2013;IR900i
 NCI2013CZE;Czech National Championship;CZE;Kostelec na Hane;NC;31.3.2013;IR1200
 NCI2013EST;Estonian National Championship;EST;Haademeeste;NC;6.4.2013;IR600
 NCI2013CRO;Croatian National Championships;CRO;Dubrava;NC;7.4.2013;IR1200F
-NCI2013FIN;Finnish National Championships;FIN;Maunula;NC;14.4.2013;IR600
+NCI2013FIN;Finnish Open National Championships;FIN;Maunula;NC;14.4.2013;IR600
 LT2013LTL;Outdoor Tournament;CZE;Litultovice;LT;27.4.2013;IR900
 IC2013AUT;International Competition;AUT;Stockerau;IC;11.5.2013;IR1800F
 LT2013VTR;VT Cup;CRO;Veliko Trgovisce;LT;18.5.2013;IR900
@@ -333,7 +332,7 @@ LT2013WUT;Wuttemberg Regional Championship;GER;Freudenstadt;LT;7.7.2013;IR900
 NC2013EST;Estonian National Championship;EST;Kulmallika;NC;14.7.2013;IR1800
 NC2013CRO;Croatian National Championships;CRO;Pozega;NC;14.7.2013;IR1800F
 NC2013RUS;Russian National Championships;RUS;Stavropol;NC;20.7.2013;IR1800F
-SRH2013GER;Hausen Cup;GER;Hausen;IC;28.7.2013;IR1800
+SRH2013GER;Spessart-Rauberland Pokals;GER;Hausen;IC;28.7.2013;IR1800
 NC2013GER;German National Championship;GER;Hausen;NC;28.7.2013;IR900
 LT2013DBR;16. Kup Dubrave;CRO;Dubrava;LT;4.8.2013;IR1800
 LT2013LTL2;Outdoor Tournament;CZE;Litultovice;LT;10.8.2013;IR900
@@ -368,7 +367,7 @@ CC2014IVA;19th Croatia Cup;CRO;Ivanic Grad;LT;29.6.2014;IR1800F
 BC2014CZE;16th Bohemia Cup;CZE;Otrokovice;IC;6.7.2014;IR1800
 NC2014AUT;Austrian National Championships;AUT;Stockerau;NC;7.7.2014;IR900
 LT2014DBR;17. Kup Dubrave;CRO;Dubrava;LT;13.7.2014;IR1800
-SRH2014GER;Hausen Cup;GER;Hausen;IC;13.7.2014;IR900
+SRH2014GER;Spessart-Rauberland Pokals;GER;Hausen;IC;13.7.2014;IR900
 NC2014FIN;Finnish National Championships;FIN;Helsinki;NC;20.7.2014;IR1800
 NC2014CRO;Croatian National Championships;CRO;Pozega;NC;20.7.2014;IR1800F
 NC2014GER;German National Championship;GER;Hannover;NC;26.7.2014;IR900
@@ -462,7 +461,7 @@ NCI2017FIN;Finnish National Championships;FIN;Maunula;NC;11.3.2017;IR600
 NCI2017EST;Estonian National Championship;EST;Haademeeste;NC;19.3.2017;IR600
 NCI2017CRO;Croatian National Championships;CRO;Dubrava;NC;2.4.2017;IR1200F
 LT2017POZ;Invitational Tournament;CRO;Velika;LT;20.5.2017;IR900
-SRH2017GER;Hausen Cup;GER;Hausen;IC;28.5.2017;IR1800
+SRH2017GER;Spessart-Rauberland Pokals;GER;Hausen;IC;28.5.2017;IR1800
 LT2017FIN;Ruskeasuo Tournament;FIN;Helsinki;LT;4.6.2017;IR900
 NC2017FRA;French National Championships;FRA;Antibes;NC;11.6.2017;IR1800
 LT2017DBR;20. Kup Dubrave;CRO;Dubrava;LT;11.6.2017;IR1800
@@ -486,7 +485,7 @@ NCI2018FRA;French National Championships;FRA;Tarbes;NC;10.2.2018;IR600F
 NCI2018FIN;Finnish National Championships;FIN;Maunula;NC;3.3.2018;IR600
 LTI2018KPZ;Pozega Cup;CRO;Pozega;LT;4.3.2018;IR900i
 NCI2018CRO;Croatian National Championships;CRO;Ivanic Grad;NC;8.4.2018;IR1200F
-SRH2018GER;Hausen Cup;GER;Hausen;IC;29.4.2018;IR1800
+SRH2018GER;Spessart-Rauberland Pokals;GER;Hausen;IC;29.4.2018;IR1800
 LT2018GRA;Austrian ECH Qualifiers;AUT;Graschnitz;LT;20.5.2018;IR1800
 NC2018CRO;Croatian National Championships;CRO;Malinska;NC;20.5.2018;IR1800F
 LT2018KOB;Austrian ECH Qualifiers;AUT;Koblach;LT;27.5.2018;IR1800
@@ -524,7 +523,7 @@ LT2019LTL;Outdoor Tournament;CZE;Litultovice;LT;27.4.2019;IR900
 LT2019HES;Hessen Regional Championship;GER;Frankfurt;LT;12.5.2019;IR900
 LT2019SHL;Outdoor Tournament;CZE;Suche Lazce;LT;18.5.2019;IR900
 LT2019POZ;Invitational Tournament;CRO;Dubrava;LT;19.5.2019;IR900
-SRH2019GER;Hausen Cup;GER;Hausen;IC;26.5.2019;IR1800
+SRH2019GER;Spessart-Rauberland Pokals;GER;Hausen;IC;26.5.2019;IR1800
 LT2019GRA;Austrian WCH Qualifiers;AUT;Graschnitz;LT;31.5.2019;IR900
 LT2019GRA2;Austrian WCH Qualifiers;AUT;Graschnitz;LT;1.6.2019;IR900
 LT2019GRA3;Austrian WCH Qualifiers;AUT;Graschnitz;LT;2.6.2019;IR900
@@ -808,6 +807,7 @@ WCF2026EST;IAU World Cup Finals;EST;Haademeeste;WC;31.10.2026;IR300
 LTI2026KOS2;Kostelec Indoor Tournament;CZE;Kostelec na Hane;LT;21.11.2026;IR600
 LTI2026SHL;Indoor Tournament;CZE;Suche Lazce;LT;5.12.2026;IR600
 LTI2026CEN;National Evaluations;FRA;Chateroux;LT;6.12.2026;IR1200
+ABL2026RO1;Armbrustliga (Round 1);GER;Postal Tournamet;IC;31.12.2026;Upcoming
 LTI2027DBR;Dubrava Trophy;CRO;Dubrava;LT;3.1.2027;Upcoming
 NJCI2027CRO;Croatian Junior National Championships;CRO;Veliko Trgovisce;NC;16.1.2027;Upcoming
 NCI2027CRO;Croatian National Championships;CRO;Veliko Trgovisce;NC;17.1.2027;Upcoming
