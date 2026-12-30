@@ -844,7 +844,7 @@ function renderAffiliation(athlete, competition) {
     if (!athlete) return "";
 
     const isClubCompetition = CLUB_BASED_LEVELS.includes(competition.level)||
-  competition.name.toLowerCase().includes('armbrustliga');
+  competition.comp_name.toLowerCase().includes('armbrustliga');
 
     // 🔵 CLUB competitions → link to club page
     if (isClubCompetition) {
