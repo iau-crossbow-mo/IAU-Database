@@ -139,7 +139,7 @@ const levelNames = {
     WCH: "World Championships"
 };
 
-const CATEGORY_ORDER = ["A", "O", "M", "W", "J", "C","S45", "S", "SM", "SW", "AS", "G", "GM", "GW","A1","A2","A3","AI","AT"];
+const CATEGORY_ORDER = ["A","A1","A2","A3","AI","AT", "O", "M", "W", "J", "C","S45", "S", "SM", "SW", "AS", "G", "GM", "GW"];
 
 // =========================
 // Competition Level Rules
@@ -166,8 +166,8 @@ const FORMAT_COLUMNS = {
     IR1800Fold: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_d3','d1_total','d2_d1','d2_d2','d2_d3','d2_total','total','rings','tens','final','final_total'],
 	Eliminations: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_d3','d1_total'],
 	Master: ['rank','athlete_id','country','category','d1_d1','d1_d2','d1_total','d2_d1','d2_d2','d2_d3'],
-	ABligai: ['rank','athlete_id','club','category','d1_total','rings','tens','final_total'],
-	ABliga: ['rank','athlete_id','club','category','d1_d1','d1_d2','d1_d3','d1_total','rings','tens','final_total']
+	ABligai: ['rank','athlete_id','category','d1_total','rings','tens','final_total'],
+	ABliga: ['rank','athlete_id','category','d1_d1','d1_d2','d1_d3','d1_total','rings','tens','final_total']
 };
 
 const FORMAT_LABELS = {
@@ -187,8 +187,8 @@ const FORMAT_LABELS = {
     IR1800Fold: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR900", d2_d1:"65m", d2_d2:"50m", d2_d3:"35m", d2_total:"IR900", total:"IR1800", rings:"R10", tens:"10", final:"F", final_total:"Total" },
 	Eliminations: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"Q Round", d1_d2:"R32", d1_d3:"R16", d1_total:"Q Rank" },
 	Master: { rank:"Rank", athlete_id:"Athlete", country:"Country", category:"Cat.", d1_d1:"50m", d1_d2:"50m", d1_total:"IR600", d2_d1:"QF", d2_d2:"SF", d2_d3:"Final" },
-	ABligai: { rank:"Rank", athlete_id:"Athlete", club:"Club", category:"Cat.", d1_total:"IR300", rings:"R10", tens:"10", final_total:"Pts." },
-	ABliga: { rank:"Rank", athlete_id:"Athlete", club:"Club", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR450", rings:"R10", tens:"10" },
+	ABligai: { rank:"Rank", athlete_id:"Athlete", category:"Cat.", d1_total:"IR300", rings:"R10", tens:"10", final_total:"Pts." },
+	ABliga: { rank:"Rank", athlete_id:"Athlete", category:"Cat.", d1_d1:"65m", d1_d2:"50m", d1_d3:"35m", d1_total:"IR450", rings:"R10", tens:"10" },
 };
 
 const FORMAT_DISPLAY_NAMES = {
@@ -883,7 +883,8 @@ function loadCompetitionPage() {
                     const competition = competitions.find(c => c.comp_id === compId);
                     if (!competition) return;
 
-                    const isClubCompetition = CLUB_BASED_LEVELS.includes(competition.level);
+                    const isClubCompetition = CLUB_BASED_LEVELS.includes(competition.level)||
+  competition.comp_name.toLowerCase().includes('armbrustliga');
 
                     // Competition Header
                     document.getElementById("competition-name").textContent = competition.comp_name;
@@ -1045,7 +1046,8 @@ function renderClassicResults(compId, athletes, resultsRaw, competition, isClubC
     const affiliationLabel = isClubCompetition ? "Club" : "Country";
     const fixedCols = ["rank", "athlete_id", "country", "category"];
     const dynamicCols = allColumns.filter(c => !fixedCols.includes(c));
-
+	const boldColumns = ["d1_total", "d2_total", "total", "final_total"];
+	
     // =========================
     // Render by Category
     // =========================
@@ -1095,6 +1097,11 @@ function renderClassicResults(compId, athletes, resultsRaw, competition, isClubC
                 if (col === "athlete_id") td.innerHTML = athlete ? `<a href="athlete.html?id=${athlete.athlete_id}">${athlete.athlete_name}</a>` : r.athlete_id || "";
                 else if (col === "country") td.innerHTML = renderAffiliation(athlete, competition);
                 else td.textContent = r[col] || "";
+				
+				if (boldColumns.includes(col)) {
+				td.style.fontWeight = "bold";
+				}
+				
                 tr.appendChild(td);
             });
 
